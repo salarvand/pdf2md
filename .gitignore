@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Testing & tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local cache & temporary outputs
+cache/
+images/
+*.log
+document.md
+sample_output.md
